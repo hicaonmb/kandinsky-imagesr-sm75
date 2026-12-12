@@ -1,7 +1,7 @@
 # Kandinsky ImageSR 2.0 — Custom Optimized Build (NVIDIA Turing / RTX 2080 Ti)
 
 This fork of the official `kandinsky-imagesr` ComfyUI node pack is tuned for a
-4× NVIDIA RTX 2080 Ti 22 GB (sm75, Turing) box: no native bfloat16, no FP8, no
+2× NVIDIA RTX 2080 Ti 22 GB (sm75, Turing) box: no native bfloat16, no FP8, no
 FlashAttention-3. Everything below was measured on that hardware with the
 8.1 s test clip (720×1280 → 1440×2560, ×2, 243 frames
 @ 30 fps). The upstream documentation is kept unchanged below this section.
